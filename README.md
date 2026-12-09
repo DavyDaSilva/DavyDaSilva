@@ -16,7 +16,8 @@ Excel and Google Sheets for all analysis as: descriptive, diagnostic, predictive
 * Negative Binomial Modeling
 * Temporal Series
 * Logistic Regression
-* DashBoard in Power BI
+* DashBoard in Power BI (Google Store)
+* DashBoard in Power BI (Desempenho RPA)
 * A/B test with Abacus.AI
 * AI agent with n8n to Automated Analyses
  
