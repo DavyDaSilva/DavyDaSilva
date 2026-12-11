@@ -14,6 +14,7 @@ Excel and Google Sheets for all analysis as: descriptive, diagnostic, predictive
 ## Projects Made:
 * DashBoards in Looker
 * DashBoard in Power BI:
+* 
    -Google Store
    -Desempenho RPA
 
