@@ -16,7 +16,6 @@ Excel and Google Sheets for all analysis as: descriptive, diagnostic, predictive
 - DashBoard in Power BI:
   - Google Store
   - Desempenho RPA
-
 * Negative Binomial Modeling
 * Temporal Series
 * Logistic Regression
