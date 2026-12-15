@@ -22,8 +22,8 @@ Excel and Google Sheets for all analysis as: descriptive, diagnostic, predictive
 * Logistic Regression
 * A/B test with Abacus.AI
 * AI agent with n8n to Automated Analyses
-• Análises de uma rede de academias. 
-• Análises Descritiva, Diagnóstica, Preditiva e Prescritiva de uma rede de cafeteria. 
+* Análises de uma rede de academias.
+* Análises Descritiva, Diagnóstica, Preditiva e Prescritiva de uma rede de cafeteria. 
  
 and I am currently working in web app using Stremlit Libery with Python
 
