@@ -15,12 +15,15 @@ Excel and Google Sheets for all analysis as: descriptive, diagnostic, predictive
 * DashBoards in Looker
 - DashBoard in Power BI:
   - Google Store
-  - Desempenho RPA
+  - Desempenho RPA da Bradesco
+  - Eficiencia do fluxo de E-mails no Power Automate 
 * Negative Binomial Modeling
 * Temporal Series
 * Logistic Regression
 * A/B test with Abacus.AI
 * AI agent with n8n to Automated Analyses
+• Análises de uma rede de academias. 
+• Análises Descritiva, Diagnóstica, Preditiva e Prescritiva de uma rede de cafeteria. 
  
 and I am currently working in web app using Stremlit Libery with Python
 
